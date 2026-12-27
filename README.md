@@ -2,41 +2,34 @@
 
 # 🚩 CTF & Offensive Security Vault
 
-**Branch-per-target exploitation logs, attacker reasoning, and root-cause remediation**
+**Created this repo to document my cybersecurity journey—labs, lessons, mistakes, and breakthroughs**
 
 [![Repo](https://img.shields.io/badge/repo-Shuboy18%2Fctf-0d1117?style=for-the-badge&logo=github)](https://github.com/Shuboy18/ctf)
-[![Workflow](https://img.shields.io/badge/strategy-branch--per--machine-1f6feb?style=for-the-badge&logo=git)](#branch-architecture)
-[![Focus](https://img.shields.io/badge/focus-VAPT%20%7C%20AppSec%20%7C%20PrivEsc-da3633?style=for-the-badge&logo=kalilinux)](#methodology)
-[![License](https://img.shields.io/badge/notes-educational%20lab-238636?style=for-the-badge)](#scope--ethics)
+[![Workflow](https://img.shields.io/badge/strategy-branch--per--machine-1f6feb?style=for-the-badge&logo=git)](#branches)
+[![Focus](https://img.shields.io/badge/focus-VAPT%20%7C%20AppSec%20%7C%20PrivEsc-da3633?style=for-the-badge&logo=kalilinux)](#what-youll-find-here)
+[![License](https://img.shields.io/badge/notes-educational%20lab-238636?style=for-the-badge)](#lab-note)
 
 </div>
 
-> **Signal over spoilers.** Every branch isolates one target machine or challenge so commit history stays readable, diffable, and easy to audit during technical interviews.
+Hey, I built this repository to share my cybersecurity journey in the open. Moving from software engineering into offensive security and AppSec means a lot of trial and error, and I wanted one place to capture how I actually think through machines—what worked, what wasted two hours, and what I learned along the way.
 
 ---
 
-## Branch Architecture
+## What You'll Find Here
 
-| Branch | Target | Track | Status | Write-up |
-| :--- | :--- | :--- | :---: | :--- |
-| `main` | Vault Index & Standards | Meta | `Active` | You are here |
-| `ctf/kioptrix-level-1` | Kioptrix: Level 1 | Boot2Root / Linux | `In Progress` | `kioptrix-level-1.md` |
-
----
-
-## Methodology
-
-```text
-Recon & Attack Surface ──▶ Hypothesis & Rabbit Holes ──▶ Foothold ──▶ PrivEsc ──▶ Patch & Verify
-```
-
-1. **Footprinting & Enumeration:** Service versions, banners, exposed routes, and assumptions before firing exploits.
-2. **Dead Ends Kept:** Failed hypotheses and rabbit holes stay in the notes to show real triage discipline.
-3. **Exploitation & Escalation:** Minimal, reproducible steps with exact preconditions.
-4. **Remediation:** Config fixes, version upgrades, and developer-level controls (AppSec/DevSecOps lens).
+- **Real lab notes, not just trophies:** Recon observations, dead ends, and the exact moment a theory clicks.
+- **One branch per target:** Every machine or challenge gets its own branch so my write-ups stay clean until I'm ready to bring them into `main`.
+- **Builder + breaker perspective:** Notes on how an issue gets exploited alongside how to fix it in real code or config.
 
 ---
 
-## Scope & Ethics
+## Branches
 
-All targets in this repository are authorized lab VMs, training platforms, and intentionally vulnerable environments. Nothing here is intended for unauthorized systems.
+- `main` — Overview and starting point for the journey
+- `ctf/kioptrix-level-1` — Kioptrix: Level 1 write-up (`kioptrix-level-1.md`)
+
+---
+
+## Lab Note
+
+Everything here comes from authorized practice boxes and training labs—strictly for learning and defensive awareness.
