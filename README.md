@@ -4,8 +4,8 @@
 
 **Created this repo to document my cybersecurity journey—labs, lessons, mistakes, and breakthroughs**
 
-[![Repo](https://img.shields.io/badge/repo-Shuboy18%2Fctf-0d1117?style=for-the-badge&logo=github)](https://github.com/Shuboy18/ctf)
-[![Workflow](https://img.shields.io/badge/strategy-branch--per--machine-1f6feb?style=for-the-badge&logo=git)](#branches)
+[![Repo](https://img.shields.io/badge/repo-Shuboy18%2FCTF-0d1117?style=for-the-badge&logo=github)](https://github.com/Shuboy18/CTF)
+[![Structure](https://img.shields.io/badge/structure-folder--per--machine-1f6feb?style=for-the-badge&logo=git)](#machines--write-ups)
 [![Focus](https://img.shields.io/badge/focus-VAPT%20%7C%20AppSec%20%7C%20PrivEsc-da3633?style=for-the-badge&logo=kalilinux)](#what-youll-find-here)
 [![License](https://img.shields.io/badge/notes-educational%20lab-238636?style=for-the-badge)](#lab-note)
 
@@ -18,15 +18,16 @@ Hey, I built this repository to share my cybersecurity journey in the open. Movi
 ## What You'll Find Here
 
 - **Real lab notes, not just trophies:** Recon observations, dead ends, and the exact moment a theory clicks.
-- **One branch per target:** Every machine or challenge gets its own branch so my write-ups stay clean until I'm ready to bring them into `main`.
+- **One folder per target:** Every machine or challenge gets its own directory under its platform (e.g., `vulnhub/`) so write-ups and assets stay clean and organized on `main`.
 - **Builder + breaker perspective:** Notes on how an issue gets exploited alongside how to fix it in real code or config.
 
 ---
 
-## Branches
+## Machines & Write-ups
 
-- `main` — Overview and starting point for the journey
-- `ctf/kioptrix-level-1` — Kioptrix: Level 1 write-up (`kioptrix-level-1.md`)
+| Platform | Machine | Difficulty | Status | Write-up |
+| :--- | :--- | :--- | :--- | :--- |
+| **VulnHub** | Kioptrix: Level 1 | Beginner / Intermediate | Rooted | [vulnhub/kioptrix-level-1](./vulnhub/kioptrix-level-1) |
 
 ---
 
