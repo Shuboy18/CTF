@@ -18,7 +18,7 @@ Hey, I built this repository to share my cybersecurity journey in the open. Movi
 ## What You'll Find Here
 
 - **Real lab notes, not just trophies:** Recon observations, dead ends, and the exact moment a theory clicks.
-- **One folder per target:** Every machine or challenge gets its own directory under its platform (e.g., `vulnhub/`) so write-ups and assets stay clean and organized on `main`.
+- **One folder per target:** Every machine or challenge gets its own directory under its platform (e.g., `vulnhub/`, `local-labs/`) so write-ups and assets stay clean and organized on `main`.
 - **Builder + breaker perspective:** Notes on how an issue gets exploited alongside how to fix it in real code or config.
 
 ---
@@ -28,6 +28,7 @@ Hey, I built this repository to share my cybersecurity journey in the open. Movi
 | Platform | Machine | Difficulty | Status | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
 | **VulnHub** | Kioptrix: Level 1 | Beginner / Intermediate | Rooted | [vulnhub/kioptrix-level-1](./vulnhub/kioptrix-level-1) |
+| **Local Lab** | Blue (Windows 7 / MS17-010) | Beginner / Intermediate | Rooted | [local-labs/blue/README.md](./local-labs/blue/README.md) |
 
 ---
 
